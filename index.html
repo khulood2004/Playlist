@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sakura Lofi - Reproductor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="player">
+    <h2 id="title">Sakura Lofi</h2>
+    <p class="subtitle">Chill ✨🌸</p>
+
+    <div class="cover">
+      <img id="cover" src="assets/rain.png" alt="Portada" />
+    </div>
+
+    <div id="progressBar" class="progress">
+      <div id="progress" class="progress-filled"></div>
+      <div id="thumb" class="thumb"></div>
+    </div>
+
+    <div class="time">
+      <span id="current">0:00</span> / <span id="duration">0:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev" class="btn">⏮</button>
+      <button id="play" class="btn">
+        <img id="playIcon" src="assets/playbtn.png" alt="Play" />
+      </button>
+      <button id="next" class="btn">⏭</button>
+    </div>
+  </div>
+
+  <audio id="audio"></audio>
+  <script src="app.js"></script>
+</body>
+</html>

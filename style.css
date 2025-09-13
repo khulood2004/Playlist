@@ -1,0 +1,108 @@
+/* Fondo general rosa con degradado */
+body {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+  background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Caja del reproductor vertical */
+.player {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background: rgba(255, 255, 255, 0.95);
+  padding:25px;
+  border-radius:30px;
+  box-shadow:0 8px 25px rgba(255, 105, 180, 0.3);
+  width:280px;
+  text-align:center;
+}
+
+/* Título y subtítulo */
+h2 {
+  margin:0;
+  font-size:1.5rem;
+  color:#e75480;
+}
+
+.subtitle {
+  margin:5px 0 15px;
+  font-size:0.9rem;
+  color:#a65c8d;
+}
+
+/* Imagen portada */
+.cover img {
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border-radius:20px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.15);
+  margin-bottom:15px;
+}
+
+/* Barra de progreso */
+.progress {
+  position:relative;
+  height:10px;
+  width:100%;
+  background:#ffe6f0;
+  border-radius:8px;
+  margin:10px 0;
+  cursor:pointer;
+}
+.progress-filled {
+  position:absolute;
+  left:0;
+  top:0;
+  height:100%;
+  width:0%;
+  background:#ff7eb9;
+}
+.thumb {
+  position:absolute;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  background:white;
+  border:3px solid #ff7eb9;
+  left:0%;
+}
+
+/* Tiempo */
+.time {
+  font-size:0.85rem;
+  color:#666;
+  margin-bottom:15px;
+}
+
+/* Botones kawaii */
+.controls {
+  display:flex;
+  gap:15px;
+}
+.btn {
+  background:#ffb6c1;
+  border:none;
+  cursor:pointer;
+  font-size:22px;
+  padding:12px;
+  border-radius:50%;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+}
+.btn:hover {
+  background:#ff85a2;
+  transform:scale(1.1);
+}
+.btn img {
+  width:28px;
+  height:28px;
+}
+
